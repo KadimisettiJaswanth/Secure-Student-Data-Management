@@ -1,0 +1,431 @@
+{
+  "generated_at": "2026-11-05 02:31:10.681023+00:00",
+  "results": {
+    "gas": {
+      "operations": {
+        "registerIdentity": 71175,
+        "setRolePolicy": 51119,
+        "grantAccess": 77635,
+        "revokeAccess": 30406,
+        "checkAccess": 37231,
+        "commitRecord": 71862,
+        "logAccess": 51705,
+        "anchorBatch": 70761
+      },
+      "before": {
+        "registerIdentity": 93327,
+        "setRolePolicy": 51119,
+        "grantAccess": 166044,
+        "revokeAccess": 30540,
+        "checkAccess": 39312,
+        "commitRecord": 93891,
+        "logAccess": 140792,
+        "anchorBatch": 70783
+      },
+      "vs_base_paper": [
+        {
+          "operation": "Grant access",
+          "base_paper": 82933,
+          "ours": 77635,
+          "note": "grantAccess on Layer 1"
+        },
+        {
+          "operation": "List a user's grants",
+          "base_paper": 621025,
+          "ours": 0,
+          "note": "read from AccessGranted events; no transaction"
+        },
+        {
+          "operation": "Authorized read (cross-chain in the paper)",
+          "base_paper": 431747,
+          "ours": 51705,
+          "note": "checkAccess is a free view call + logAccess on Layer 2"
+        },
+        {
+          "operation": "Authorized read, low sensitivity (Merkle batch of 20)",
+          "base_paper": 431747,
+          "ours": 2683,
+          "note": "anchorBatch shared by 20 reads"
+        },
+        {
+          "operation": "Authorized read, low sensitivity (Merkle batch of 200)",
+          "base_paper": 431747,
+          "ours": 268,
+          "note": "measured by scripts/gas_batching.py"
+        }
+      ],
+      "grant_below_paper": true,
+      "read_below_paper": true
+    },
+    "risk": {
+      "models": {
+        "XGBoost": {
+          "threshold": 0.95,
+          "precision": 0.9744,
+          "recall": 0.8542,
+          "f1": 0.9104,
+          "roc_auc": 0.9858,
+          "pr_auc": 0.9508,
+          "tn": 32697.0,
+          "fp": 50.0,
+          "fn": 325.0,
+          "tp": 1904.0
+        },
+        "Logistic Regression": {
+          "threshold": 0.91,
+          "precision": 0.8597,
+          "recall": 0.8026,
+          "f1": 0.8302,
+          "roc_auc": 0.9769,
+          "pr_auc": 0.9047,
+          "tn": 32455.0,
+          "fp": 292.0,
+          "fn": 440.0,
+          "tp": 1789.0
+        },
+        "Random Forest": {
+          "threshold": 0.76,
+          "precision": 0.9497,
+          "recall": 0.8807,
+          "f1": 0.9139,
+          "roc_auc": 0.9885,
+          "pr_auc": 0.9523,
+          "tn": 32643.0,
+          "fp": 104.0,
+          "fn": 266.0,
+          "tp": 1963.0
+        }
+      },
+      "xgboost": {
+        "threshold": 0.95,
+        "precision": 0.9744,
+        "recall": 0.8542,
+        "f1": 0.9104,
+        "roc_auc": 0.9858,
+        "pr_auc": 0.9508,
+        "tn": 32697.0,
+        "fp": 50.0,
+        "fn": 325.0,
+        "tp": 1904.0
+      },
+      "decisions_pct": {
+        "attack": {
+          "allow": 6.24,
+          "step_up": 9.87,
+          "deny": 83.89
+        },
+        "normal": {
+          "allow": 97.93,
+          "step_up": 1.93,
+          "deny": 0.14
+        }
+      }
+    },
+    "authorization": {
+      "cases": 342,
+      "correct": 342,
+      "accuracy": 1.0,
+      "confusion": {
+        "permit->permit": 153,
+        "permit->deny": 0,
+        "deny->permit": 0,
+        "deny->deny": 189
+      },
+      "by_grant_state": {
+        "none": "72/72",
+        "active": "66/66",
+        "revoked": "66/66",
+        "expired": "66/66",
+        "n/a": "72/72"
+      },
+      "mismatches": [],
+      "permitted_reads_final_decision": {
+        "allow": 117,
+        "step_up": 0,
+        "deny": 21
+      }
+    },
+    "integrity": {
+      "tampered_objects": 50,
+      "tampered_db_hashes": 20,
+      "controls": 10,
+      "job_detected_objects": 50,
+      "job_detected_db_hashes": 20,
+      "job_false_positives": 0,
+      "read_blocked_objects": 50,
+      "read_blocked_db_hashes": 20,
+      "read_controls_served": 10,
+      "read_requests_not_reaching_integrity_check": 0,
+      "other_statuses": [],
+      "job_detection_rate": 1.0,
+      "read_detection_rate": 1.0
+    },
+    "auth": {
+      "attacks": 13,
+      "blocked": 13,
+      "all_blocked": true,
+      "results": [
+        {
+          "attack": "Password brute force (account lockout)",
+          "blocked": true,
+          "detail": "5 wrong passwords -> 401; correct password afterwards -> 423 (Too many failed attempts. Try again in 15 minute(s).)"
+        },
+        {
+          "attack": "Login flooding from one IP (rate limit)",
+          "blocked": true,
+          "detail": "15 attempts in a row: first 429 at attempt 11"
+        },
+        {
+          "attack": "Login without MFA (using the password-step token)",
+          "blocked": true,
+          "detail": "/auth/me, /records, /students -> [401, 401, 401]"
+        },
+        {
+          "attack": "Wrong 2-step code",
+          "blocked": true,
+          "detail": "-> 401"
+        },
+        {
+          "attack": "Tampered JWT (role changed to admin, old signature)",
+          "blocked": true,
+          "detail": "GET /users -> 401"
+        },
+        {
+          "attack": "JWT signed with a different key",
+          "blocked": true,
+          "detail": "GET /users -> 401"
+        },
+        {
+          "attack": "Unsigned JWT (alg: none)",
+          "blocked": true,
+          "detail": "GET /users -> 401"
+        },
+        {
+          "attack": "Replay of an expired access token",
+          "blocked": true,
+          "detail": "GET /users -> 401"
+        },
+        {
+          "attack": "Privilege escalation (student calling an admin API)",
+          "blocked": true,
+          "detail": "/auth/me -> 200; GET /users -> 403"
+        },
+        {
+          "attack": "Replay of a used refresh token",
+          "blocked": true,
+          "detail": "replayed old token -> 401; newest token after the replay -> 401 (whole session revoked)"
+        },
+        {
+          "attack": "Refresh token used after sign-out",
+          "blocked": true,
+          "detail": "-> 401"
+        },
+        {
+          "attack": "Sensitive action without step-up / with someone else's / a normal token as step-up",
+          "blocked": true,
+          "detail": "none -> 401, other admin's -> 401, ordinary token -> 401; own fresh step-up -> 200"
+        },
+        {
+          "attack": "Token of an account disabled after sign-in",
+          "blocked": true,
+          "detail": "-> 403"
+        }
+      ]
+    },
+    "latency": {
+      "levels": [
+        10,
+        50,
+        100
+      ],
+      "run_time_per_level": "45s",
+      "client_side": [
+        {
+          "users": 10,
+          "outcome": "allow, Merkle batch",
+          "requests": 94,
+          "failures": 0,
+          "p50_ms": 66.0,
+          "p95_ms": 250.0,
+          "p99_ms": 1200.0,
+          "requests_per_s": 2.1
+        },
+        {
+          "users": 10,
+          "outcome": "allow, individual L2 tx",
+          "requests": 102,
+          "failures": 0,
+          "p50_ms": 100.0,
+          "p95_ms": 1100.0,
+          "p99_ms": 10000.0,
+          "requests_per_s": 2.3
+        },
+        {
+          "users": 50,
+          "outcome": "allow, Merkle batch",
+          "requests": 439,
+          "failures": 0,
+          "p50_ms": 94.0,
+          "p95_ms": 1900.0,
+          "p99_ms": 2900.0,
+          "requests_per_s": 9.9
+        },
+        {
+          "users": 50,
+          "outcome": "allow, individual L2 tx",
+          "requests": 467,
+          "failures": 0,
+          "p50_ms": 170.0,
+          "p95_ms": 3200.0,
+          "p99_ms": 11000.0,
+          "requests_per_s": 10.5
+        },
+        {
+          "users": 100,
+          "outcome": "allow, Merkle batch",
+          "requests": 615,
+          "failures": 0,
+          "p50_ms": 610.0,
+          "p95_ms": 2100.0,
+          "p99_ms": 3600.0,
+          "requests_per_s": 13.9
+        },
+        {
+          "users": 100,
+          "outcome": "allow, individual L2 tx",
+          "requests": 580,
+          "failures": 0,
+          "p50_ms": 2500.0,
+          "p95_ms": 4400.0,
+          "p99_ms": 12000.0,
+          "requests_per_s": 13.1
+        },
+        {
+          "users": 100,
+          "outcome": "error 409",
+          "requests": 7,
+          "failures": 7,
+          "p50_ms": 3100.0,
+          "p95_ms": 6200.0,
+          "p99_ms": 6200.0,
+          "requests_per_s": 0.2
+        }
+      ],
+      "server_side": [
+        {
+          "users": 10,
+          "allowed_reads": "individual L2 tx",
+          "count": 103,
+          "p50_ms": 77.5,
+          "p95_ms": 567.2
+        },
+        {
+          "users": 10,
+          "allowed_reads": "Merkle batch",
+          "count": 94,
+          "p50_ms": 38.1,
+          "p95_ms": 73.6
+        },
+        {
+          "users": 50,
+          "allowed_reads": "individual L2 tx",
+          "count": 473,
+          "p50_ms": 126.2,
+          "p95_ms": 1875.9
+        },
+        {
+          "users": 50,
+          "allowed_reads": "Merkle batch",
+          "count": 447,
+          "p50_ms": 52.9,
+          "p95_ms": 773.2
+        },
+        {
+          "users": 100,
+          "allowed_reads": "individual L2 tx",
+          "count": 591,
+          "p50_ms": 2165.4,
+          "p95_ms": 2635.0
+        },
+        {
+          "users": 100,
+          "allowed_reads": "Merkle batch",
+          "count": 632,
+          "p50_ms": 288.4,
+          "p95_ms": 776.2
+        }
+      ],
+      "worst_allow_p95_ms": 4400.0,
+      "total_requests": 2304,
+      "allowed_share": 0.997,
+      "errors": 7
+    },
+    "audit": {
+      "entries": 3121,
+      "verified_on_layer2": 3114,
+      "completeness": 0.9978,
+      "by_mode": {
+        "write/individual": 424,
+        "read/individual": 1478,
+        "read/batched": 1219
+      },
+      "outcomes": {
+        "write/individual/verified": 424,
+        "read/individual/verified": 1471,
+        "read/individual/FAILED": 7,
+        "read/batched/verified": 1219
+      },
+      "failures": [
+        {
+          "request_id": "5d2070dd-468d-41fc-9dcb-e9f1cb2d89b8",
+          "action": "read",
+          "mode": "individual",
+          "decision": "deny",
+          "l2_tx_hash": null
+        },
+        {
+          "request_id": "a72c9ef5-3633-4e68-bd3c-717afd7f3eb5",
+          "action": "read",
+          "mode": "individual",
+          "decision": "deny",
+          "l2_tx_hash": null
+        },
+        {
+          "request_id": "c25d034b-a756-406e-89c0-e64dd6a11053",
+          "action": "read",
+          "mode": "individual",
+          "decision": "deny",
+          "l2_tx_hash": null
+        },
+        {
+          "request_id": "98c0ff22-698d-43f2-bac6-7142fa7cad3e",
+          "action": "read",
+          "mode": "individual",
+          "decision": "deny",
+          "l2_tx_hash": null
+        },
+        {
+          "request_id": "9e103295-67cf-4a7d-bf62-ad66bb199f5b",
+          "action": "read",
+          "mode": "individual",
+          "decision": "deny",
+          "l2_tx_hash": null
+        },
+        {
+          "request_id": "10003f44-b715-46eb-8aad-00932dc7a180",
+          "action": "read",
+          "mode": "individual",
+          "decision": "deny",
+          "l2_tx_hash": null
+        },
+        {
+          "request_id": "3f13603d-206c-4b1b-be0f-a1dba045280c",
+          "action": "read",
+          "mode": "individual",
+          "decision": "deny",
+          "l2_tx_hash": null
+        }
+      ]
+    }
+  }
+}

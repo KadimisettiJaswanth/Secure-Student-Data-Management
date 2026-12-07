@@ -1,0 +1,10 @@
+{
+  "registerIdentity": 71175,
+  "setRolePolicy": 51119,
+  "grantAccess": 77635,
+  "revokeAccess": 30406,
+  "checkAccess": 37231,
+  "commitRecord": 71862,
+  "logAccess": 51705,
+  "anchorBatch": 70761
+}

@@ -1,0 +1,8 @@
+scenario,allow,step_up,deny
+credential_stuffing,0.00,3.71,96.29
+impossible_travel,11.41,25.10,63.50
+insider_bulk,29.45,6.71,63.85
+new_device_sensitive,0.00,16.05,83.95
+normal,97.93,1.93,0.14
+off_hours,1.42,8.53,90.05
+privilege_misuse,0.00,6.16,93.84

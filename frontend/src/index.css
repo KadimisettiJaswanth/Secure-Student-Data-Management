@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+/* Soft pastel theme with claymorphism accents: puffy rounded surfaces lit from the
+   top-left (white highlight) with a soft coloured shadow below-right. */
+:root {
+  --page-bg: #eef1fb;
+  --clay-surface: #f7f8fe;
+  --clay-shadow: 136, 146, 196; /* rgb used in the shadows */
+  --accent-from: #6d72f5;
+  --accent-to: #9a6cf2;
+}
+
+body {
+  @apply text-slate-800 antialiased;
+  background: var(--page-bg);
+}
+
+@layer components {
+  /* Raised card */
+  .clay-card {
+    background: var(--clay-surface);
+    border-radius: 1.75rem;
+    box-shadow:
+      14px 14px 30px rgba(var(--clay-shadow), 0.28),
+      -10px -10px 24px rgba(255, 255, 255, 0.95),
+      inset 3px 3px 6px rgba(255, 255, 255, 0.9),
+      inset -4px -4px 10px rgba(var(--clay-shadow), 0.12);
+  }
+
+  /* Smaller, flatter version for in-app panels */
+  .clay-panel {
+    background: var(--clay-surface);
+    border-radius: 1.25rem;
+    box-shadow:
+      8px 8px 18px rgba(var(--clay-shadow), 0.2),
+      -6px -6px 14px rgba(255, 255, 255, 0.9),
+      inset 2px 2px 4px rgba(255, 255, 255, 0.8);
+  }
+
+  /* Pressed-in field */
+  .clay-input {
+    @apply w-full px-4 py-3 text-sm text-slate-800 placeholder-slate-400 outline-none transition;
+    background: #e9ecf8;
+    border-radius: 1rem;
+    border: 1.5px solid transparent;
+    box-shadow:
+      inset 4px 4px 8px rgba(var(--clay-shadow), 0.22),
+      inset -4px -4px 8px rgba(255, 255, 255, 0.9);
+  }
+  .clay-input:focus {
+    border-color: rgba(109, 114, 245, 0.55);
+    background: #eef0fb;
+  }
+
+  /* Puffy primary button */
+  .clay-button {
+    @apply w-full py-3 text-sm font-semibold text-white transition;
+    border-radius: 1rem;
+    background: linear-gradient(135deg, var(--accent-from), var(--accent-to));
+    box-shadow:
+      6px 8px 18px rgba(109, 114, 245, 0.35),
+      inset 3px 3px 6px rgba(255, 255, 255, 0.35),
+      inset -3px -4px 8px rgba(40, 30, 120, 0.25);
+  }
+  .clay-button:hover:not(:disabled) {
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+  }
+  .clay-button:active:not(:disabled) {
+    transform: translateY(1px);
+    box-shadow:
+      2px 3px 8px rgba(109, 114, 245, 0.3),
+      inset 3px 3px 8px rgba(40, 30, 120, 0.3);
+  }
+  .clay-button:disabled {
+    @apply cursor-not-allowed opacity-60;
+  }
+
+  /* Secondary pill button */
+  .clay-chip {
+    @apply px-3.5 py-2 text-sm font-medium text-slate-700 transition;
+    border-radius: 0.9rem;
+    background: var(--clay-surface);
+    box-shadow:
+      4px 4px 10px rgba(var(--clay-shadow), 0.22),
+      -4px -4px 10px rgba(255, 255, 255, 0.95);
+  }
+  .clay-chip:hover:not(:disabled) {
+    color: #4f46e5;
+  }
+  .clay-chip:active:not(:disabled) {
+    box-shadow:
+      inset 3px 3px 6px rgba(var(--clay-shadow), 0.25),
+      inset -3px -3px 6px rgba(255, 255, 255, 0.9);
+  }
+  .clay-chip:disabled {
+    @apply cursor-not-allowed opacity-50;
+  }
+
+  /* Decorative 3D blob */
+  .clay-blob {
+    border-radius: 42% 58% 55% 45% / 48% 42% 58% 52%;
+    box-shadow:
+      inset -10px -12px 24px rgba(0, 0, 0, 0.1),
+      inset 10px 12px 22px rgba(255, 255, 255, 0.6),
+      16px 20px 40px rgba(var(--clay-shadow), 0.3);
+  }
+}

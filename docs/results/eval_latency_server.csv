@@ -1,0 +1,7 @@
+users,allowed_reads,count,p50_ms,p95_ms
+10,individual L2 tx,103,77.5,567.2
+10,Merkle batch,94,38.1,73.6
+50,individual L2 tx,473,126.2,1875.9
+50,Merkle batch,447,52.9,773.2
+100,individual L2 tx,591,2165.4,2635.0
+100,Merkle batch,632,288.4,776.2

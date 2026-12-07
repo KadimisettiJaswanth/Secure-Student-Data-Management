@@ -1,0 +1,6 @@
+operation,base_paper,ours,note
+Grant access,82933,77635,grantAccess on Layer 1
+List a user's grants,621025,0,read from AccessGranted events; no transaction
+Authorized read (cross-chain in the paper),431747,51705,checkAccess is a free view call + logAccess on Layer 2
+"Authorized read, low sensitivity (Merkle batch of 20)",431747,2683,anchorBatch shared by 20 reads
+"Authorized read, low sensitivity (Merkle batch of 200)",431747,268,measured by scripts/gas_batching.py

@@ -1,0 +1,9 @@
+operation,before_optimisation,after_optimisation,saving_pct
+registerIdentity,93327,71175,23.7
+setRolePolicy,51119,51119,0.0
+grantAccess,166044,77635,53.2
+revokeAccess,30540,30406,0.4
+checkAccess,39312,37231,5.3
+commitRecord,93891,71862,23.5
+logAccess,140792,51705,63.3
+anchorBatch,70783,70761,0.0

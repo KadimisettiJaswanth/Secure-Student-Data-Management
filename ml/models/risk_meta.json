@@ -1,0 +1,70 @@
+{
+  "model": "xgboost-20261102-1642",
+  "features": [
+    "new_device",
+    "hour_of_day",
+    "off_hours",
+    "location_changed",
+    "failed_attempts_24h",
+    "requests_last_1h",
+    "request_ratio",
+    "record_sensitivity",
+    "role_record_type_match",
+    "distinct_students_1h",
+    "previous_denials_24h",
+    "days_since_last_login",
+    "role_admin",
+    "role_advisor",
+    "role_exam_cell",
+    "role_faculty",
+    "role_student"
+  ],
+  "thresholds": {
+    "allow_below": 0.45,
+    "deny_from": 0.96
+  },
+  "params": {
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "n_estimators": 400,
+    "min_child_weight": 5,
+    "scale_pos_weight": 11.99
+  },
+  "trained_at": "2026-11-02T16:42:55.992112+00:00",
+  "data": {
+    "file": "ml/data/access_events.csv",
+    "events": 141806,
+    "attack_share": 0.0737,
+    "train_days": "1-70",
+    "test_days": "71-90"
+  },
+  "test_metrics": {
+    "threshold": 0.95,
+    "precision": 0.9744,
+    "recall": 0.8542,
+    "f1": 0.9104,
+    "roc_auc": 0.9858,
+    "pr_auc": 0.9508,
+    "tn": 32697.0,
+    "fp": 50.0,
+    "fn": 325.0,
+    "tp": 1904.0
+  },
+  "test_metrics_flagged": {
+    "precision": 0.7548,
+    "recall": 0.9376,
+    "f1": 0.8363,
+    "roc_auc": 0.9858,
+    "pr_auc": 0.9508,
+    "tn": 32068.0,
+    "fp": 679.0,
+    "fn": 139.0,
+    "tp": 2090.0
+  },
+  "latency_ms": {
+    "score_mean_ms": 0.812,
+    "score_p95_ms": 1.063,
+    "score_plus_shap_mean_ms": 7.261,
+    "score_plus_shap_p95_ms": 9.405
+  }
+}

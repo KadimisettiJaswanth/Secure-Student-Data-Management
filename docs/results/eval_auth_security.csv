@@ -1,0 +1,14 @@
+attack,blocked,detail
+Password brute force (account lockout),True,5 wrong passwords -> 401; correct password afterwards -> 423 (Too many failed attempts. Try again in 15 minute(s).)
+Login flooding from one IP (rate limit),True,15 attempts in a row: first 429 at attempt 11
+Login without MFA (using the password-step token),True,"/auth/me, /records, /students -> [401, 401, 401]"
+Wrong 2-step code,True,-> 401
+"Tampered JWT (role changed to admin, old signature)",True,GET /users -> 401
+JWT signed with a different key,True,GET /users -> 401
+Unsigned JWT (alg: none),True,GET /users -> 401
+Replay of an expired access token,True,GET /users -> 401
+Privilege escalation (student calling an admin API),True,/auth/me -> 200; GET /users -> 403
+Replay of a used refresh token,True,replayed old token -> 401; newest token after the replay -> 401 (whole session revoked)
+Refresh token used after sign-out,True,-> 401
+Sensitive action without step-up / with someone else's / a normal token as step-up,True,"none -> 401, other admin's -> 401, ordinary token -> 401; own fresh step-up -> 200"
+Token of an account disabled after sign-in,True,-> 403

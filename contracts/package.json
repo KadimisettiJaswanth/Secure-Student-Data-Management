@@ -1,0 +1,25 @@
+{
+  "name": "records-contracts",
+  "version": "0.1.0",
+  "description": "Smart Contracts - Layer 1 (AccessPolicy) and Layer 2 (AuditLedger)",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node:l1": "node scripts/with-env.js HARDHAT_CHAIN_ID=31337 -- hardhat node --port 8545",
+    "node:l2": "node scripts/with-env.js HARDHAT_CHAIN_ID=31338 -- hardhat node --port 8546",
+    "deploy:l1": "hardhat run scripts/deploy-l1.js --network l1",
+    "deploy:l2": "hardhat run scripts/deploy-l2.js --network l2",
+    "gas-report": "node scripts/with-env.js REPORT_GAS=true -- hardhat test",
+    "chain:l1": "node scripts/persistent-chain.js l1",
+    "chain:l2": "node scripts/persistent-chain.js l2",
+    "deploy-if-needed:l1": "hardhat run scripts/deploy-if-needed.js --network l1",
+    "deploy-if-needed:l2": "hardhat run scripts/deploy-if-needed.js --network l2",
+    "gas-table": "hardhat run scripts/gas-table.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.1.0",
+    "ganache": "^7.9.2",
+    "hardhat": "^2.22.0"
+  }
+}

@@ -1,0 +1,343 @@
+action,role,subject,student,same_department,is_advisor,record_type,grant_state,expected,authorization,l1_reason,final_decision,http_status,correct,ms
+read,admin,Eval Admin,EVAL-A,False,False,marks,none,permit,permit,allowed,allow,200,True,3116.9
+read,admin,Eval Admin,EVAL-A,False,False,marks,active,permit,permit,allowed,allow,200,True,175.6
+read,admin,Eval Admin,EVAL-A,False,False,marks,revoked,permit,permit,allowed,allow,200,True,127.1
+read,admin,Eval Admin,EVAL-A,False,False,marks,expired,permit,permit,allowed,allow,200,True,165.4
+read,admin,Eval Admin,EVAL-A,False,False,attendance,none,permit,permit,allowed,allow,200,True,87.8
+read,admin,Eval Admin,EVAL-A,False,False,attendance,active,permit,permit,allowed,allow,200,True,110.9
+read,admin,Eval Admin,EVAL-A,False,False,attendance,revoked,permit,permit,allowed,allow,200,True,57.3
+read,admin,Eval Admin,EVAL-A,False,False,attendance,expired,permit,permit,allowed,allow,200,True,57.0
+read,admin,Eval Admin,EVAL-A,False,False,personal,none,permit,permit,allowed,allow,200,True,146.4
+read,admin,Eval Admin,EVAL-A,False,False,personal,active,permit,permit,allowed,allow,200,True,143.6
+read,admin,Eval Admin,EVAL-A,False,False,personal,revoked,permit,permit,allowed,allow,200,True,147.5
+read,admin,Eval Admin,EVAL-A,False,False,personal,expired,permit,permit,allowed,allow,200,True,147.1
+read,admin,Eval Admin,EVAL-B,False,False,marks,none,permit,permit,allowed,allow,200,True,160.4
+read,admin,Eval Admin,EVAL-B,False,False,marks,active,permit,permit,allowed,allow,200,True,148.6
+read,admin,Eval Admin,EVAL-B,False,False,marks,revoked,permit,permit,allowed,allow,200,True,145.5
+read,admin,Eval Admin,EVAL-B,False,False,marks,expired,permit,permit,allowed,allow,200,True,92.5
+read,admin,Eval Admin,EVAL-B,False,False,attendance,none,permit,permit,allowed,allow,200,True,119.9
+read,admin,Eval Admin,EVAL-B,False,False,attendance,active,permit,permit,allowed,allow,200,True,106.3
+read,admin,Eval Admin,EVAL-B,False,False,attendance,revoked,permit,permit,allowed,allow,200,True,108.9
+read,admin,Eval Admin,EVAL-B,False,False,attendance,expired,permit,permit,allowed,allow,200,True,74.2
+read,admin,Eval Admin,EVAL-B,False,False,personal,none,permit,permit,allowed,allow,200,True,193.7
+read,admin,Eval Admin,EVAL-B,False,False,personal,active,permit,permit,allowed,allow,200,True,112.5
+read,admin,Eval Admin,EVAL-B,False,False,personal,revoked,permit,permit,allowed,allow,200,True,88.0
+read,admin,Eval Admin,EVAL-B,False,False,personal,expired,permit,permit,allowed,allow,200,True,143.8
+read,admin,Eval Admin,EVAL-A,False,False,marks,none,permit,permit,allowed,allow,200,True,104.7
+read,admin,Eval Admin,EVAL-A,False,False,marks,active,permit,permit,allowed,allow,200,True,130.8
+read,admin,Eval Admin,EVAL-A,False,False,marks,revoked,permit,permit,allowed,allow,200,True,140.9
+read,admin,Eval Admin,EVAL-A,False,False,marks,expired,permit,permit,allowed,allow,200,True,146.3
+read,admin,Eval Admin,EVAL-A,False,False,attendance,none,permit,permit,allowed,allow,200,True,62.7
+read,admin,Eval Admin,EVAL-A,False,False,attendance,active,permit,permit,allowed,allow,200,True,56.3
+read,admin,Eval Admin,EVAL-A,False,False,attendance,revoked,permit,permit,allowed,allow,200,True,105.8
+read,admin,Eval Admin,EVAL-A,False,False,attendance,expired,permit,permit,allowed,allow,200,True,90.0
+read,admin,Eval Admin,EVAL-A,False,False,personal,none,permit,permit,allowed,allow,200,True,112.9
+read,admin,Eval Admin,EVAL-A,False,False,personal,active,permit,permit,allowed,allow,200,True,131.1
+read,admin,Eval Admin,EVAL-A,False,False,personal,revoked,permit,permit,allowed,allow,200,True,135.3
+read,admin,Eval Admin,EVAL-A,False,False,personal,expired,permit,permit,allowed,allow,200,True,136.7
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,marks,none,permit,permit,allowed,allow,200,True,83.2
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,marks,active,permit,permit,allowed,allow,200,True,92.9
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,marks,revoked,permit,permit,allowed,allow,200,True,101.0
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,marks,expired,permit,permit,allowed,allow,200,True,97.1
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,attendance,none,permit,permit,allowed,allow,200,True,101.8
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,attendance,active,permit,permit,allowed,allow,200,True,92.1
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,attendance,revoked,permit,permit,allowed,allow,200,True,79.9
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,attendance,expired,permit,permit,allowed,allow,200,True,135.0
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,personal,none,deny,deny,no_permission,deny,404,True,73.9
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,personal,active,permit,permit,allowed,deny,403,True,209.1
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,personal,revoked,deny,deny,grant_revoked,deny,403,True,96.1
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,personal,expired,deny,deny,grant_expired,deny,403,True,94.1
+read,exam_cell,Eval Exam Cell,EVAL-B,False,False,marks,none,permit,permit,allowed,allow,200,True,95.7
+read,exam_cell,Eval Exam Cell,EVAL-B,False,False,marks,active,permit,permit,allowed,allow,200,True,198.6
+read,exam_cell,Eval Exam Cell,EVAL-B,False,False,marks,revoked,permit,permit,allowed,allow,200,True,112.2
+read,exam_cell,Eval Exam Cell,EVAL-B,False,False,marks,expired,permit,permit,allowed,allow,200,True,131.5
+read,exam_cell,Eval Exam Cell,EVAL-B,False,False,attendance,none,permit,permit,allowed,allow,200,True,74.0
+read,exam_cell,Eval Exam Cell,EVAL-B,False,False,attendance,active,permit,permit,allowed,allow,200,True,109.6
+read,exam_cell,Eval Exam Cell,EVAL-B,False,False,attendance,revoked,permit,permit,allowed,allow,200,True,93.4
+read,exam_cell,Eval Exam Cell,EVAL-B,False,False,attendance,expired,permit,permit,allowed,allow,200,True,57.2
+read,exam_cell,Eval Exam Cell,EVAL-B,False,False,personal,none,deny,deny,no_permission,deny,404,True,58.1
+read,exam_cell,Eval Exam Cell,EVAL-B,False,False,personal,active,permit,permit,allowed,deny,403,True,110.2
+read,exam_cell,Eval Exam Cell,EVAL-B,False,False,personal,revoked,deny,deny,grant_revoked,deny,403,True,68.6
+read,exam_cell,Eval Exam Cell,EVAL-B,False,False,personal,expired,deny,deny,grant_expired,deny,403,True,69.1
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,marks,none,permit,permit,allowed,allow,200,True,129.8
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,marks,active,permit,permit,allowed,allow,200,True,111.4
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,marks,revoked,permit,permit,allowed,allow,200,True,79.3
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,marks,expired,permit,permit,allowed,allow,200,True,70.1
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,attendance,none,permit,permit,allowed,allow,200,True,48.0
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,attendance,active,permit,permit,allowed,allow,200,True,46.7
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,attendance,revoked,permit,permit,allowed,allow,200,True,51.8
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,attendance,expired,permit,permit,allowed,allow,200,True,50.3
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,personal,none,deny,deny,no_permission,deny,404,True,63.4
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,personal,active,permit,permit,allowed,deny,403,True,95.7
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,personal,revoked,deny,deny,grant_revoked,deny,403,True,66.1
+read,exam_cell,Eval Exam Cell,EVAL-A,False,False,personal,expired,deny,deny,grant_expired,deny,403,True,68.4
+read,faculty,Eval Faculty A,EVAL-A,True,False,marks,none,permit,permit,allowed,allow,200,True,87.9
+read,faculty,Eval Faculty A,EVAL-A,True,False,marks,active,permit,permit,allowed,allow,200,True,91.8
+read,faculty,Eval Faculty A,EVAL-A,True,False,marks,revoked,permit,permit,allowed,allow,200,True,91.5
+read,faculty,Eval Faculty A,EVAL-A,True,False,marks,expired,permit,permit,allowed,allow,200,True,87.9
+read,faculty,Eval Faculty A,EVAL-A,True,False,attendance,none,deny,deny,no_permission,deny,404,True,63.2
+read,faculty,Eval Faculty A,EVAL-A,True,False,attendance,active,permit,permit,allowed,deny,403,True,98.6
+read,faculty,Eval Faculty A,EVAL-A,True,False,attendance,revoked,deny,deny,grant_revoked,deny,403,True,66.2
+read,faculty,Eval Faculty A,EVAL-A,True,False,attendance,expired,deny,deny,grant_expired,deny,403,True,60.5
+read,faculty,Eval Faculty A,EVAL-A,True,False,personal,none,deny,deny,no_permission,deny,404,True,65.0
+read,faculty,Eval Faculty A,EVAL-A,True,False,personal,active,permit,permit,allowed,deny,403,True,98.9
+read,faculty,Eval Faculty A,EVAL-A,True,False,personal,revoked,deny,deny,grant_revoked,deny,403,True,61.1
+read,faculty,Eval Faculty A,EVAL-A,True,False,personal,expired,deny,deny,grant_expired,deny,403,True,68.1
+read,faculty,Eval Faculty A,EVAL-B,False,False,marks,none,deny,deny,wrong_department,deny,404,True,66.0
+read,faculty,Eval Faculty A,EVAL-B,False,False,marks,active,permit,permit,allowed,allow,200,True,128.5
+read,faculty,Eval Faculty A,EVAL-B,False,False,marks,revoked,deny,deny,grant_revoked,deny,403,True,100.0
+read,faculty,Eval Faculty A,EVAL-B,False,False,marks,expired,deny,deny,grant_expired,deny,403,True,55.2
+read,faculty,Eval Faculty A,EVAL-B,False,False,attendance,none,deny,deny,no_permission,deny,404,True,63.4
+read,faculty,Eval Faculty A,EVAL-B,False,False,attendance,active,permit,permit,allowed,deny,403,True,92.5
+read,faculty,Eval Faculty A,EVAL-B,False,False,attendance,revoked,deny,deny,grant_revoked,deny,403,True,65.0
+read,faculty,Eval Faculty A,EVAL-B,False,False,attendance,expired,deny,deny,grant_expired,deny,403,True,76.8
+read,faculty,Eval Faculty A,EVAL-B,False,False,personal,none,deny,deny,no_permission,deny,404,True,76.9
+read,faculty,Eval Faculty A,EVAL-B,False,False,personal,active,permit,permit,allowed,deny,403,True,93.3
+read,faculty,Eval Faculty A,EVAL-B,False,False,personal,revoked,deny,deny,grant_revoked,deny,403,True,55.4
+read,faculty,Eval Faculty A,EVAL-B,False,False,personal,expired,deny,deny,grant_expired,deny,403,True,60.0
+read,faculty,Eval Faculty A,EVAL-A,True,False,marks,none,permit,permit,allowed,allow,200,True,70.0
+read,faculty,Eval Faculty A,EVAL-A,True,False,marks,active,permit,permit,allowed,allow,200,True,74.4
+read,faculty,Eval Faculty A,EVAL-A,True,False,marks,revoked,permit,permit,allowed,allow,200,True,85.1
+read,faculty,Eval Faculty A,EVAL-A,True,False,marks,expired,permit,permit,allowed,allow,200,True,80.3
+read,faculty,Eval Faculty A,EVAL-A,True,False,attendance,none,deny,deny,no_permission,deny,404,True,55.2
+read,faculty,Eval Faculty A,EVAL-A,True,False,attendance,active,permit,permit,allowed,deny,403,True,85.7
+read,faculty,Eval Faculty A,EVAL-A,True,False,attendance,revoked,deny,deny,grant_revoked,deny,403,True,59.7
+read,faculty,Eval Faculty A,EVAL-A,True,False,attendance,expired,deny,deny,grant_expired,deny,403,True,56.8
+read,faculty,Eval Faculty A,EVAL-A,True,False,personal,none,deny,deny,no_permission,deny,404,True,53.4
+read,faculty,Eval Faculty A,EVAL-A,True,False,personal,active,permit,permit,allowed,deny,403,True,91.8
+read,faculty,Eval Faculty A,EVAL-A,True,False,personal,revoked,deny,deny,grant_revoked,deny,403,True,51.4
+read,faculty,Eval Faculty A,EVAL-A,True,False,personal,expired,deny,deny,grant_expired,deny,403,True,83.7
+read,faculty,Eval Faculty B,EVAL-A,False,False,marks,none,deny,deny,wrong_department,deny,404,True,59.1
+read,faculty,Eval Faculty B,EVAL-A,False,False,marks,active,permit,permit,allowed,allow,200,True,148.2
+read,faculty,Eval Faculty B,EVAL-A,False,False,marks,revoked,deny,deny,grant_revoked,deny,403,True,66.8
+read,faculty,Eval Faculty B,EVAL-A,False,False,marks,expired,deny,deny,grant_expired,deny,403,True,70.0
+read,faculty,Eval Faculty B,EVAL-A,False,False,attendance,none,deny,deny,no_permission,deny,404,True,61.5
+read,faculty,Eval Faculty B,EVAL-A,False,False,attendance,active,permit,permit,allowed,deny,403,True,82.1
+read,faculty,Eval Faculty B,EVAL-A,False,False,attendance,revoked,deny,deny,grant_revoked,deny,403,True,50.6
+read,faculty,Eval Faculty B,EVAL-A,False,False,attendance,expired,deny,deny,grant_expired,deny,403,True,54.7
+read,faculty,Eval Faculty B,EVAL-A,False,False,personal,none,deny,deny,no_permission,deny,404,True,56.4
+read,faculty,Eval Faculty B,EVAL-A,False,False,personal,active,permit,permit,allowed,deny,403,True,84.5
+read,faculty,Eval Faculty B,EVAL-A,False,False,personal,revoked,deny,deny,grant_revoked,deny,403,True,56.6
+read,faculty,Eval Faculty B,EVAL-A,False,False,personal,expired,deny,deny,grant_expired,deny,403,True,53.2
+read,faculty,Eval Faculty B,EVAL-B,True,False,marks,none,permit,permit,allowed,allow,200,True,78.9
+read,faculty,Eval Faculty B,EVAL-B,True,False,marks,active,permit,permit,allowed,allow,200,True,73.9
+read,faculty,Eval Faculty B,EVAL-B,True,False,marks,revoked,permit,permit,allowed,allow,200,True,76.4
+read,faculty,Eval Faculty B,EVAL-B,True,False,marks,expired,permit,permit,allowed,allow,200,True,80.1
+read,faculty,Eval Faculty B,EVAL-B,True,False,attendance,none,deny,deny,no_permission,deny,404,True,60.7
+read,faculty,Eval Faculty B,EVAL-B,True,False,attendance,active,permit,permit,allowed,deny,403,True,92.0
+read,faculty,Eval Faculty B,EVAL-B,True,False,attendance,revoked,deny,deny,grant_revoked,deny,403,True,55.9
+read,faculty,Eval Faculty B,EVAL-B,True,False,attendance,expired,deny,deny,grant_expired,deny,403,True,53.1
+read,faculty,Eval Faculty B,EVAL-B,True,False,personal,none,deny,deny,no_permission,deny,404,True,62.3
+read,faculty,Eval Faculty B,EVAL-B,True,False,personal,active,permit,permit,allowed,deny,403,True,80.8
+read,faculty,Eval Faculty B,EVAL-B,True,False,personal,revoked,deny,deny,grant_revoked,deny,403,True,65.9
+read,faculty,Eval Faculty B,EVAL-B,True,False,personal,expired,deny,deny,grant_expired,deny,403,True,51.3
+read,faculty,Eval Faculty B,EVAL-A,False,False,marks,none,deny,deny,wrong_department,deny,404,True,72.4
+read,faculty,Eval Faculty B,EVAL-A,False,False,marks,active,permit,permit,allowed,allow,200,True,86.1
+read,faculty,Eval Faculty B,EVAL-A,False,False,marks,revoked,deny,deny,grant_revoked,deny,403,True,62.9
+read,faculty,Eval Faculty B,EVAL-A,False,False,marks,expired,deny,deny,grant_expired,deny,403,True,73.1
+read,faculty,Eval Faculty B,EVAL-A,False,False,attendance,none,deny,deny,no_permission,deny,404,True,55.5
+read,faculty,Eval Faculty B,EVAL-A,False,False,attendance,active,permit,permit,allowed,deny,403,True,120.5
+read,faculty,Eval Faculty B,EVAL-A,False,False,attendance,revoked,deny,deny,grant_revoked,deny,403,True,78.7
+read,faculty,Eval Faculty B,EVAL-A,False,False,attendance,expired,deny,deny,grant_expired,deny,403,True,65.0
+read,faculty,Eval Faculty B,EVAL-A,False,False,personal,none,deny,deny,no_permission,deny,404,True,53.8
+read,faculty,Eval Faculty B,EVAL-A,False,False,personal,active,permit,permit,allowed,deny,403,True,83.6
+read,faculty,Eval Faculty B,EVAL-A,False,False,personal,revoked,deny,deny,grant_revoked,deny,403,True,77.9
+read,faculty,Eval Faculty B,EVAL-A,False,False,personal,expired,deny,deny,grant_expired,deny,403,True,73.1
+read,advisor,Eval Advisor A,EVAL-A,True,True,marks,none,deny,deny,no_permission,deny,404,True,87.8
+read,advisor,Eval Advisor A,EVAL-A,True,True,marks,active,permit,permit,allowed,deny,403,True,380.4
+read,advisor,Eval Advisor A,EVAL-A,True,True,marks,revoked,deny,deny,grant_revoked,deny,403,True,56.8
+read,advisor,Eval Advisor A,EVAL-A,True,True,marks,expired,deny,deny,grant_expired,deny,403,True,64.8
+read,advisor,Eval Advisor A,EVAL-A,True,True,attendance,none,permit,permit,allowed,allow,200,True,53.2
+read,advisor,Eval Advisor A,EVAL-A,True,True,attendance,active,permit,permit,allowed,allow,200,True,43.6
+read,advisor,Eval Advisor A,EVAL-A,True,True,attendance,revoked,permit,permit,allowed,allow,200,True,46.7
+read,advisor,Eval Advisor A,EVAL-A,True,True,attendance,expired,permit,permit,allowed,allow,200,True,44.2
+read,advisor,Eval Advisor A,EVAL-A,True,True,personal,none,permit,permit,allowed,allow,200,True,68.1
+read,advisor,Eval Advisor A,EVAL-A,True,True,personal,active,permit,permit,allowed,allow,200,True,66.9
+read,advisor,Eval Advisor A,EVAL-A,True,True,personal,revoked,permit,permit,allowed,allow,200,True,88.9
+read,advisor,Eval Advisor A,EVAL-A,True,True,personal,expired,permit,permit,allowed,allow,200,True,70.1
+read,advisor,Eval Advisor A,EVAL-B,False,False,marks,none,deny,deny,no_permission,deny,404,True,102.0
+read,advisor,Eval Advisor A,EVAL-B,False,False,marks,active,permit,permit,allowed,deny,403,True,115.1
+read,advisor,Eval Advisor A,EVAL-B,False,False,marks,revoked,deny,deny,grant_revoked,deny,403,True,73.1
+read,advisor,Eval Advisor A,EVAL-B,False,False,marks,expired,deny,deny,grant_expired,deny,403,True,57.8
+read,advisor,Eval Advisor A,EVAL-B,False,False,attendance,none,deny,deny,out_of_scope,deny,404,True,53.8
+read,advisor,Eval Advisor A,EVAL-B,False,False,attendance,active,permit,permit,allowed,allow,200,True,53.7
+read,advisor,Eval Advisor A,EVAL-B,False,False,attendance,revoked,deny,deny,out_of_scope,deny,404,True,103.5
+read,advisor,Eval Advisor A,EVAL-B,False,False,attendance,expired,deny,deny,out_of_scope,deny,404,True,67.3
+read,advisor,Eval Advisor A,EVAL-B,False,False,personal,none,deny,deny,out_of_scope,deny,404,True,57.5
+read,advisor,Eval Advisor A,EVAL-B,False,False,personal,active,permit,permit,allowed,allow,200,True,79.8
+read,advisor,Eval Advisor A,EVAL-B,False,False,personal,revoked,deny,deny,out_of_scope,deny,404,True,70.4
+read,advisor,Eval Advisor A,EVAL-B,False,False,personal,expired,deny,deny,out_of_scope,deny,404,True,77.5
+read,advisor,Eval Advisor A,EVAL-A,True,False,marks,none,deny,deny,no_permission,deny,404,True,79.7
+read,advisor,Eval Advisor A,EVAL-A,True,False,marks,active,permit,permit,allowed,deny,403,True,80.8
+read,advisor,Eval Advisor A,EVAL-A,True,False,marks,revoked,deny,deny,grant_revoked,deny,403,True,47.9
+read,advisor,Eval Advisor A,EVAL-A,True,False,marks,expired,deny,deny,grant_expired,deny,403,True,56.6
+read,advisor,Eval Advisor A,EVAL-A,True,False,attendance,none,deny,deny,out_of_scope,deny,404,True,63.4
+read,advisor,Eval Advisor A,EVAL-A,True,False,attendance,active,permit,permit,allowed,allow,200,True,59.9
+read,advisor,Eval Advisor A,EVAL-A,True,False,attendance,revoked,deny,deny,out_of_scope,deny,404,True,74.0
+read,advisor,Eval Advisor A,EVAL-A,True,False,attendance,expired,deny,deny,out_of_scope,deny,404,True,71.0
+read,advisor,Eval Advisor A,EVAL-A,True,False,personal,none,deny,deny,out_of_scope,deny,404,True,56.2
+read,advisor,Eval Advisor A,EVAL-A,True,False,personal,active,permit,permit,allowed,allow,200,True,90.9
+read,advisor,Eval Advisor A,EVAL-A,True,False,personal,revoked,deny,deny,out_of_scope,deny,404,True,72.7
+read,advisor,Eval Advisor A,EVAL-A,True,False,personal,expired,deny,deny,out_of_scope,deny,404,True,71.4
+read,advisor,Eval Advisor B,EVAL-A,False,False,marks,none,deny,deny,no_permission,deny,404,True,55.2
+read,advisor,Eval Advisor B,EVAL-A,False,False,marks,active,permit,permit,allowed,deny,403,True,84.5
+read,advisor,Eval Advisor B,EVAL-A,False,False,marks,revoked,deny,deny,grant_revoked,deny,403,True,74.6
+read,advisor,Eval Advisor B,EVAL-A,False,False,marks,expired,deny,deny,grant_expired,deny,403,True,63.1
+read,advisor,Eval Advisor B,EVAL-A,False,False,attendance,none,deny,deny,out_of_scope,deny,404,True,66.5
+read,advisor,Eval Advisor B,EVAL-A,False,False,attendance,active,permit,permit,allowed,allow,200,True,58.7
+read,advisor,Eval Advisor B,EVAL-A,False,False,attendance,revoked,deny,deny,out_of_scope,deny,404,True,71.7
+read,advisor,Eval Advisor B,EVAL-A,False,False,attendance,expired,deny,deny,out_of_scope,deny,404,True,64.6
+read,advisor,Eval Advisor B,EVAL-A,False,False,personal,none,deny,deny,out_of_scope,deny,404,True,59.4
+read,advisor,Eval Advisor B,EVAL-A,False,False,personal,active,permit,permit,allowed,allow,200,True,93.1
+read,advisor,Eval Advisor B,EVAL-A,False,False,personal,revoked,deny,deny,out_of_scope,deny,404,True,69.5
+read,advisor,Eval Advisor B,EVAL-A,False,False,personal,expired,deny,deny,out_of_scope,deny,404,True,77.1
+read,advisor,Eval Advisor B,EVAL-B,True,True,marks,none,deny,deny,no_permission,deny,404,True,65.7
+read,advisor,Eval Advisor B,EVAL-B,True,True,marks,active,permit,permit,allowed,deny,403,True,90.0
+read,advisor,Eval Advisor B,EVAL-B,True,True,marks,revoked,deny,deny,grant_revoked,deny,403,True,75.5
+read,advisor,Eval Advisor B,EVAL-B,True,True,marks,expired,deny,deny,grant_expired,deny,403,True,65.3
+read,advisor,Eval Advisor B,EVAL-B,True,True,attendance,none,permit,permit,allowed,allow,200,True,42.2
+read,advisor,Eval Advisor B,EVAL-B,True,True,attendance,active,permit,permit,allowed,allow,200,True,66.5
+read,advisor,Eval Advisor B,EVAL-B,True,True,attendance,revoked,permit,permit,allowed,allow,200,True,43.7
+read,advisor,Eval Advisor B,EVAL-B,True,True,attendance,expired,permit,permit,allowed,allow,200,True,45.8
+read,advisor,Eval Advisor B,EVAL-B,True,True,personal,none,permit,permit,allowed,allow,200,True,72.8
+read,advisor,Eval Advisor B,EVAL-B,True,True,personal,active,permit,permit,allowed,allow,200,True,75.4
+read,advisor,Eval Advisor B,EVAL-B,True,True,personal,revoked,permit,permit,allowed,allow,200,True,74.2
+read,advisor,Eval Advisor B,EVAL-B,True,True,personal,expired,permit,permit,allowed,allow,200,True,84.5
+read,advisor,Eval Advisor B,EVAL-A,False,False,marks,none,deny,deny,no_permission,deny,404,True,50.5
+read,advisor,Eval Advisor B,EVAL-A,False,False,marks,active,permit,permit,allowed,deny,403,True,74.4
+read,advisor,Eval Advisor B,EVAL-A,False,False,marks,revoked,deny,deny,grant_revoked,deny,403,True,46.4
+read,advisor,Eval Advisor B,EVAL-A,False,False,marks,expired,deny,deny,grant_expired,deny,403,True,62.0
+read,advisor,Eval Advisor B,EVAL-A,False,False,attendance,none,deny,deny,out_of_scope,deny,404,True,59.3
+read,advisor,Eval Advisor B,EVAL-A,False,False,attendance,active,permit,permit,allowed,allow,200,True,60.0
+read,advisor,Eval Advisor B,EVAL-A,False,False,attendance,revoked,deny,deny,out_of_scope,deny,404,True,74.4
+read,advisor,Eval Advisor B,EVAL-A,False,False,attendance,expired,deny,deny,out_of_scope,deny,404,True,70.8
+read,advisor,Eval Advisor B,EVAL-A,False,False,personal,none,deny,deny,out_of_scope,deny,404,True,58.1
+read,advisor,Eval Advisor B,EVAL-A,False,False,personal,active,permit,permit,allowed,allow,200,True,91.8
+read,advisor,Eval Advisor B,EVAL-A,False,False,personal,revoked,deny,deny,out_of_scope,deny,404,True,72.2
+read,advisor,Eval Advisor B,EVAL-A,False,False,personal,expired,deny,deny,out_of_scope,deny,404,True,67.8
+read,student,Eval Student 1,own,True,False,marks,none,permit,permit,allowed,allow,200,True,110.6
+read,student,Eval Student 1,own,True,False,attendance,none,permit,permit,allowed,allow,200,True,50.3
+read,student,Eval Student 1,own,True,False,personal,none,permit,permit,allowed,allow,200,True,69.0
+read,student,Eval Student 1,EVAL-B,False,False,marks,none,deny,deny,no_permission,deny,404,True,53.9
+read,student,Eval Student 1,EVAL-B,False,False,marks,active,permit,permit,allowed,allow,200,True,88.3
+read,student,Eval Student 1,EVAL-B,False,False,marks,revoked,deny,deny,grant_revoked,deny,403,True,53.7
+read,student,Eval Student 1,EVAL-B,False,False,marks,expired,deny,deny,grant_expired,deny,403,True,55.0
+read,student,Eval Student 1,EVAL-B,False,False,attendance,none,deny,deny,no_permission,deny,404,True,55.0
+read,student,Eval Student 1,EVAL-B,False,False,attendance,active,permit,permit,allowed,allow,200,True,56.8
+read,student,Eval Student 1,EVAL-B,False,False,attendance,revoked,deny,deny,grant_revoked,deny,403,True,61.7
+read,student,Eval Student 1,EVAL-B,False,False,attendance,expired,deny,deny,grant_expired,deny,403,True,69.6
+read,student,Eval Student 1,EVAL-B,False,False,personal,none,deny,deny,no_permission,deny,404,True,73.8
+read,student,Eval Student 1,EVAL-B,False,False,personal,active,permit,permit,allowed,allow,200,True,111.4
+read,student,Eval Student 1,EVAL-B,False,False,personal,revoked,deny,deny,grant_revoked,deny,403,True,65.8
+read,student,Eval Student 1,EVAL-B,False,False,personal,expired,deny,deny,grant_expired,deny,403,True,82.7
+read,student,Eval Student 1,EVAL-A,True,False,marks,none,deny,deny,no_permission,deny,404,True,69.2
+read,student,Eval Student 1,EVAL-A,True,False,marks,active,permit,permit,allowed,allow,200,True,120.0
+read,student,Eval Student 1,EVAL-A,True,False,marks,revoked,deny,deny,grant_revoked,deny,403,True,75.2
+read,student,Eval Student 1,EVAL-A,True,False,marks,expired,deny,deny,grant_expired,deny,403,True,78.5
+read,student,Eval Student 1,EVAL-A,True,False,attendance,none,deny,deny,no_permission,deny,404,True,95.3
+read,student,Eval Student 1,EVAL-A,True,False,attendance,active,permit,permit,allowed,allow,200,True,70.4
+read,student,Eval Student 1,EVAL-A,True,False,attendance,revoked,deny,deny,grant_revoked,deny,403,True,78.1
+read,student,Eval Student 1,EVAL-A,True,False,attendance,expired,deny,deny,grant_expired,deny,403,True,70.7
+read,student,Eval Student 1,EVAL-A,True,False,personal,none,deny,deny,no_permission,deny,404,True,74.9
+read,student,Eval Student 1,EVAL-A,True,False,personal,active,permit,permit,allowed,allow,200,True,141.3
+read,student,Eval Student 1,EVAL-A,True,False,personal,revoked,deny,deny,grant_revoked,deny,403,True,74.5
+read,student,Eval Student 1,EVAL-A,True,False,personal,expired,deny,deny,grant_expired,deny,403,True,82.0
+read,student,Eval Student 2,EVAL-A,False,False,marks,none,deny,deny,no_permission,deny,404,True,56.0
+read,student,Eval Student 2,EVAL-A,False,False,marks,active,permit,permit,allowed,allow,200,True,104.8
+read,student,Eval Student 2,EVAL-A,False,False,marks,revoked,deny,deny,grant_revoked,deny,403,True,46.9
+read,student,Eval Student 2,EVAL-A,False,False,marks,expired,deny,deny,grant_expired,deny,403,True,55.2
+read,student,Eval Student 2,EVAL-A,False,False,attendance,none,deny,deny,no_permission,deny,404,True,61.5
+read,student,Eval Student 2,EVAL-A,False,False,attendance,active,permit,permit,allowed,allow,200,True,73.1
+read,student,Eval Student 2,EVAL-A,False,False,attendance,revoked,deny,deny,grant_revoked,deny,403,True,56.0
+read,student,Eval Student 2,EVAL-A,False,False,attendance,expired,deny,deny,grant_expired,deny,403,True,55.0
+read,student,Eval Student 2,EVAL-A,False,False,personal,none,deny,deny,no_permission,deny,404,True,55.7
+read,student,Eval Student 2,EVAL-A,False,False,personal,active,permit,permit,allowed,allow,200,True,83.1
+read,student,Eval Student 2,EVAL-A,False,False,personal,revoked,deny,deny,grant_revoked,deny,403,True,53.5
+read,student,Eval Student 2,EVAL-A,False,False,personal,expired,deny,deny,grant_expired,deny,403,True,57.7
+read,student,Eval Student 2,own,True,False,marks,none,permit,permit,allowed,allow,200,True,67.4
+read,student,Eval Student 2,own,True,False,attendance,none,permit,permit,allowed,allow,200,True,41.7
+read,student,Eval Student 2,own,True,False,personal,none,permit,permit,allowed,allow,200,True,68.5
+read,student,Eval Student 2,EVAL-A,False,False,marks,none,deny,deny,no_permission,deny,404,True,51.4
+read,student,Eval Student 2,EVAL-A,False,False,marks,active,permit,permit,allowed,allow,200,True,81.9
+read,student,Eval Student 2,EVAL-A,False,False,marks,revoked,deny,deny,grant_revoked,deny,403,True,47.8
+read,student,Eval Student 2,EVAL-A,False,False,marks,expired,deny,deny,grant_expired,deny,403,True,56.3
+read,student,Eval Student 2,EVAL-A,False,False,attendance,none,deny,deny,no_permission,deny,404,True,57.6
+read,student,Eval Student 2,EVAL-A,False,False,attendance,active,permit,permit,allowed,allow,200,True,56.0
+read,student,Eval Student 2,EVAL-A,False,False,attendance,revoked,deny,deny,grant_revoked,deny,403,True,47.4
+read,student,Eval Student 2,EVAL-A,False,False,attendance,expired,deny,deny,grant_expired,deny,403,True,73.4
+read,student,Eval Student 2,EVAL-A,False,False,personal,none,deny,deny,no_permission,deny,404,True,53.2
+read,student,Eval Student 2,EVAL-A,False,False,personal,active,permit,permit,allowed,allow,200,True,83.2
+read,student,Eval Student 2,EVAL-A,False,False,personal,revoked,deny,deny,grant_revoked,deny,403,True,56.6
+read,student,Eval Student 2,EVAL-A,False,False,personal,expired,deny,deny,grant_expired,deny,403,True,49.0
+write,admin,Eval Admin,EVAL-A,False,False,marks,n/a,permit,permit,,allow,201,True,
+write,admin,Eval Admin,EVAL-A,False,False,attendance,n/a,permit,permit,,allow,201,True,
+write,admin,Eval Admin,EVAL-A,False,False,personal,n/a,permit,permit,,allow,201,True,
+write,admin,Eval Admin,EVAL-B,False,False,marks,n/a,permit,permit,,allow,201,True,
+write,admin,Eval Admin,EVAL-B,False,False,attendance,n/a,permit,permit,,allow,201,True,
+write,admin,Eval Admin,EVAL-B,False,False,personal,n/a,permit,permit,,allow,201,True,
+write,admin,Eval Admin,EVAL-A,False,False,marks,n/a,permit,permit,,allow,201,True,
+write,admin,Eval Admin,EVAL-A,False,False,attendance,n/a,permit,permit,,allow,201,True,
+write,admin,Eval Admin,EVAL-A,False,False,personal,n/a,permit,permit,,allow,201,True,
+write,exam_cell,Eval Exam Cell,EVAL-A,False,False,marks,n/a,permit,permit,,allow,201,True,
+write,exam_cell,Eval Exam Cell,EVAL-A,False,False,attendance,n/a,permit,permit,,allow,201,True,
+write,exam_cell,Eval Exam Cell,EVAL-A,False,False,personal,n/a,deny,deny,,deny,403,True,
+write,exam_cell,Eval Exam Cell,EVAL-B,False,False,marks,n/a,permit,permit,,allow,201,True,
+write,exam_cell,Eval Exam Cell,EVAL-B,False,False,attendance,n/a,permit,permit,,allow,201,True,
+write,exam_cell,Eval Exam Cell,EVAL-B,False,False,personal,n/a,deny,deny,,deny,403,True,
+write,exam_cell,Eval Exam Cell,EVAL-A,False,False,marks,n/a,permit,permit,,allow,201,True,
+write,exam_cell,Eval Exam Cell,EVAL-A,False,False,attendance,n/a,permit,permit,,allow,201,True,
+write,exam_cell,Eval Exam Cell,EVAL-A,False,False,personal,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty A,EVAL-A,True,False,marks,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty A,EVAL-A,True,False,attendance,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty A,EVAL-A,True,False,personal,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty A,EVAL-B,False,False,marks,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty A,EVAL-B,False,False,attendance,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty A,EVAL-B,False,False,personal,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty A,EVAL-A,True,False,marks,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty A,EVAL-A,True,False,attendance,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty A,EVAL-A,True,False,personal,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty B,EVAL-A,False,False,marks,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty B,EVAL-A,False,False,attendance,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty B,EVAL-A,False,False,personal,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty B,EVAL-B,True,False,marks,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty B,EVAL-B,True,False,attendance,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty B,EVAL-B,True,False,personal,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty B,EVAL-A,False,False,marks,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty B,EVAL-A,False,False,attendance,n/a,deny,deny,,deny,403,True,
+write,faculty,Eval Faculty B,EVAL-A,False,False,personal,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor A,EVAL-A,True,True,marks,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor A,EVAL-A,True,True,attendance,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor A,EVAL-A,True,True,personal,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor A,EVAL-B,False,False,marks,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor A,EVAL-B,False,False,attendance,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor A,EVAL-B,False,False,personal,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor A,EVAL-A,True,False,marks,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor A,EVAL-A,True,False,attendance,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor A,EVAL-A,True,False,personal,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor B,EVAL-A,False,False,marks,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor B,EVAL-A,False,False,attendance,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor B,EVAL-A,False,False,personal,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor B,EVAL-B,True,True,marks,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor B,EVAL-B,True,True,attendance,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor B,EVAL-B,True,True,personal,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor B,EVAL-A,False,False,marks,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor B,EVAL-A,False,False,attendance,n/a,deny,deny,,deny,403,True,
+write,advisor,Eval Advisor B,EVAL-A,False,False,personal,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 1,EVAL-A,True,False,marks,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 1,EVAL-A,True,False,attendance,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 1,EVAL-A,True,False,personal,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 1,EVAL-B,False,False,marks,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 1,EVAL-B,False,False,attendance,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 1,EVAL-B,False,False,personal,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 1,EVAL-A,True,False,marks,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 1,EVAL-A,True,False,attendance,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 1,EVAL-A,True,False,personal,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 2,EVAL-A,False,False,marks,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 2,EVAL-A,False,False,attendance,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 2,EVAL-A,False,False,personal,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 2,EVAL-B,True,False,marks,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 2,EVAL-B,True,False,attendance,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 2,EVAL-B,True,False,personal,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 2,EVAL-A,False,False,marks,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 2,EVAL-A,False,False,attendance,n/a,deny,deny,,deny,403,True,
+write,student,Eval Student 2,EVAL-A,False,False,personal,n/a,deny,deny,,deny,403,True,

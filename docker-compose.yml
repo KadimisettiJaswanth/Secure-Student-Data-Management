@@ -1,0 +1,40 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: records-postgres
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: student_records
+      POSTGRES_USER: records_user
+      POSTGRES_PASSWORD: records_dev
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U records_user -d student_records"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  minio:
+    image: cgr.dev/chainguard/minio:latest
+    container_name: records-minio
+    restart: unless-stopped
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin123
+    volumes:
+      - miniodata:/data
+    command: server /data --console-address ":9001"
+    # The backend creates the private bucket (S3_BUCKET) on first use; new buckets have no
+    # public access. (MinIO no longer publishes its mc image on Docker Hub.)
+
+volumes:
+  pgdata:
+    driver: local
+  miniodata:
+    driver: local
